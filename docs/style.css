@@ -1,0 +1,23 @@
+@font-face { font-family: "Familjen Grotesk"; font-weight: 400; src: url(fonts/familjen-grotesk-latin-400-normal.woff2); font-display: swap }
+@font-face { font-family: "Familjen Grotesk"; font-weight: 700; src: url(fonts/familjen-grotesk-latin-700-normal.woff2); font-display: swap }
+* { box-sizing: border-box; margin: 0 }
+body { background: #c69c6d; color: #111; font: 400 1.25rem/1.45 "Familjen Grotesk", system-ui, sans-serif }
+main { max-width: 1184px; margin: 0 auto; padding: 48px 24px; display: grid; gap: 48px }
+.spread { display: grid; grid-template-columns: 1fr 1fr }
+.page { display: block; width: 100%; height: auto; background: #fff }
+.page:nth-child(2):not(.card + .page) { border-left: 1px solid #d9d9d9 }
+.card { padding: 0 48px 0 0; display: flex; flex-direction: column; gap: 1em; max-width: 34em }
+.card.end { padding: 0 0 0 48px; justify-content: flex-end }
+h1 { font-size: clamp(3.2rem, 8.6vw, 6.75rem); line-height: .93; letter-spacing: -.02em; margin-bottom: .15em; text-wrap: balance }
+h2 { font-size: 2.5rem; line-height: 1 }
+a { color: inherit; font-weight: 700; text-underline-offset: .15em }
+a:hover { text-decoration-thickness: 3px }
+a:focus-visible { outline: 3px solid #111; outline-offset: 3px }
+.small { font-size: 1rem }
+@media (max-width: 720px) {
+  main { padding: 24px 12px; gap: 12px }
+  .spread { grid-template-columns: 1fr; gap: 12px }
+  .page:nth-child(2) { border: 0 !important }
+  .card, .card.end { padding: 8px 8px 20px }
+  .card.end { padding-top: 24px }
+}

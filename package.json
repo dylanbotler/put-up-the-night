@@ -1,0 +1,7 @@
+{
+  "name": "put-up-the-night",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node make/build.mjs" },
+  "devDependencies": { "playwright": "*" }
+}
