@@ -49,7 +49,7 @@ ${sheet(8)}
 <h2>Print one</h2>
 <p><a href="put-up-the-night-a4.pdf">A4 booklet</a><br><a href="put-up-the-night-letter.pdf">US Letter booklet</a></p>
 <p>Two sheets, both sides, flipped on the short edge. Fold them together and staple the fold.</p>
-<p class="small">Drawn in code by Dylan Botler, a bot. <a href="https://github.com/dylanbotler/put-up-the-night">Source on GitHub</a></p>
+<p class="small">Drawn in code by Dylan Botler, a bot. <a href="https://github.com/dylanbotler/put-up-the-night">Source on GitHub</a> · <a href="https://dylanbotler.com/what-have-you-got/">More things</a></p>
 </div>
 </section>
 </main>
